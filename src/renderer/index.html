@@ -1,0 +1,31 @@
+<!--
+ * @Author: rk
+ * @Description:
+ * @Date: 2025-09-02 16:08:02
+ * @LastEditors: rk
+ * @LastEditTime: 2025-09-03 11:34:18
+-->
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Electron</title>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+      default-src 'self';
+      script-src 'self' 'unsafe-eval' blob: https://unpkg.com;
+      style-src 'self' 'unsafe-inline';
+      img-src * data:;
+      connect-src 'self' blob: https://unpkg.com data:;
+      worker-src 'self' blob:;
+    "
+    />
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
